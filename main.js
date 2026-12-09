@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       id: 0,
       eyebrow: 'MEDICINA POR IMÁGENES · MENDOZA',
-      title: 'Resonancia Magnética con tecnología de avanzada.',
+      title: 'Resonancia Magnética con tecnología de avanzada',
       desc: 'Contamos con un resonador a la vanguardia tecnológica de Mendoza, junto con un equipo de profesionales que te acompaña durante tu estudio.',
       btnTurnoText: 'Solicitar turno',
       btnTurnoMsg: 'Hola, quisiera solicitar un turno de Resonancia Magnética.',
@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       id: 1,
       eyebrow: 'HEMODINAMIA',
-      title: 'Tecnología especializada. Experiencia médica.',
+      title: 'Tecnología especializada. Experiencia médica',
       desc: 'Cardiología intervencionista, electrofisiología y neurointervencionismo, con tecnología angiográfica y criterio médico.',
       btnTurnoText: 'Consultar por Hemodinamia',
       btnTurnoMsg: 'Hola, quisiera consultar por el servicio de Hemodinamia.',
@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       id: 2,
       eyebrow: 'SEDE MITRE',
-      title: 'Un espacio para acompañarte en cada estudio.',
+      title: 'Un espacio para acompañarte en cada estudio',
       desc: 'Conocé nuestra sede de Mitre 775 y consultá por los servicios disponibles.',
       btnTurnoText: 'Solicitar turno',
       btnTurnoMsg: 'Hola, quisiera consultar por un turno en Sede Mitre.',

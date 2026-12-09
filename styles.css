@@ -5,10 +5,10 @@
 
 :root {
   /* Paleta oficial de marca */
-  --blue-primary: #1A3160;
+  --blue-primary: #191B35;
   --blue-btn-icon: #0F52B5;
   --blue-deep: #191B35;
-  --blue-dark-hero: #1A3160;
+  --blue-dark-hero: #191B35;
   --cyan-accent: #00CFFF;
   --cyan-accent-hover: #0F52B5;
   --cyan-light: #E6FAFF;
@@ -23,8 +23,8 @@
   /* Elevaciones sutiles y elegantes */
   --shadow-subtle: 0 2px 10px rgba(25, 27, 53, 0.04);
   --shadow-card: 0 4px 20px rgba(25, 27, 53, 0.06);
-  --shadow-hover: 0 8px 30px rgba(26, 49, 96, 0.12);
-  --shadow-deep: 0 12px 40px rgba(26, 49, 96, 0.25);
+  --shadow-hover: 0 8px 30px rgba(25, 27, 53, 0.12);
+  --shadow-deep: 0 12px 40px rgba(25, 27, 53, 0.25);
 
   /* Tipografía: Onest para títulos, Inter para bajadas y cuerpo */
   --font-title: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -191,7 +191,7 @@ p {
 /* Combinación de azul más claro y más oscuro según referencia */
 .title-light,
 .title-blue {
-  color: var(--blue-primary); /* #1A3160 - Azul más claro */
+  color: var(--blue-btn-icon); /* #0F52B5 - secundario */
 }
 
 .title-dark,
@@ -249,7 +249,7 @@ p {
 
 .btn-cyan {
   background-color: var(--cyan-accent);
-  color: #1A3160;
+  color: #191B35;
   font-weight: 600;
 }
 
@@ -262,12 +262,12 @@ p {
 
 /* ==========================================================================
    SISTEMA DE BOTONES OFICIALES (SEGÚN REFERENCIA)
-   - Botón Primario (derecha): Azul institucional sólido (#1A3160) con texto blanco
-   - Botón Secundario o Fondos Oscuros (izquierda): Celeste claro (#F0F5FB) con texto azul (#1A3160) y borde sutil
+   - Botón Primario (derecha): Azul institucional sólido (#191B35) con texto blanco
+   - Botón Secundario o Fondos Oscuros (izquierda): Celeste claro (#F0F5FB) con texto azul (#191B35) y borde sutil
    ========================================================================== */
 
 .btn-primary {
-  background-color: var(--blue-primary); /* #1A3160 */
+  background-color: var(--blue-btn-icon); /* #0F52B5 */
   color: var(--white);
   border: 1.5px solid transparent;
   padding: 12px 24px;
@@ -278,7 +278,7 @@ p {
   gap: 10px;
   font-size: 0.95rem;
   font-weight: 600;
-  box-shadow: 0 4px 14px rgba(26, 49, 96, 0.22);
+  box-shadow: 0 4px 14px rgba(25, 27, 53, 0.22);
   transition: all var(--transition-fast);
   cursor: pointer;
   text-decoration: none;
@@ -289,7 +289,7 @@ p {
   background-color: #191B35;
   color: var(--white);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(26, 49, 96, 0.32);
+  box-shadow: 0 6px 20px rgba(25, 27, 53, 0.32);
 }
 
 .btn-primary .icon {
@@ -298,7 +298,7 @@ p {
 
 .btn-secondary {
   background-color: var(--bg-light-sec); /* #F0F5FB */
-  color: var(--blue-primary); /* #1A3160 */
+  color: var(--blue-primary); /* #191B35 */
   border: 1.5px solid var(--border-color); /* #DCE3EF */
   border-radius: var(--radius-full);
   padding: 12px 24px;
@@ -312,7 +312,7 @@ p {
   cursor: pointer;
   text-decoration: none;
   white-space: nowrap;
-  box-shadow: 0 2px 8px rgba(26, 49, 96, 0.05);
+  box-shadow: 0 2px 8px rgba(25, 27, 53, 0.05);
 }
 
 .btn-secondary:hover {
@@ -320,7 +320,7 @@ p {
   border-color: #BACEE7;
   color: #191B35;
   transform: translateY(-2px);
-  box-shadow: 0 4px 14px rgba(26, 49, 96, 0.12);
+  box-shadow: 0 4px 14px rgba(25, 27, 53, 0.12);
 }
 
 .btn-secondary .icon {
@@ -618,14 +618,14 @@ p {
   font-size: 0.88rem;
   font-weight: 600;
   color: var(--white);
-  background-color: var(--blue-primary);
-  box-shadow: 0 4px 12px rgba(26, 49, 96, 0.2);
+  background-color: var(--blue-btn-icon);
+  box-shadow: 0 4px 12px rgba(25, 27, 53, 0.2);
 }
 
 .btn-turnos:hover {
   background-color: #191B35;
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(26, 49, 96, 0.28);
+  box-shadow: 0 6px 16px rgba(25, 27, 53, 0.28);
 }
 
 /* Mobile Toggle */
@@ -713,11 +713,11 @@ p {
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg, 
-    #1A3160 0%, 
-    #1A3160 38%, 
-    rgba(26, 49, 96, 0.85) 55%, 
-    rgba(26, 49, 96, 0.35) 75%, 
-    rgba(26, 49, 96, 0.05) 100%
+    #191B35 0%, 
+    #191B35 38%, 
+    rgba(25, 27, 53, 0.85) 55%, 
+    rgba(25, 27, 53, 0.35) 75%, 
+    rgba(25, 27, 53, 0.05) 100%
   );
   z-index: 2;
 }
@@ -933,12 +933,12 @@ p {
 .service-item-clean:hover {
   transform: translateY(-2px);
   border-color: rgba(0, 207, 255, 0.45);
-  box-shadow: 0 8px 26px rgba(26, 49, 96, 0.09);
+  box-shadow: 0 8px 26px rgba(25, 27, 53, 0.09);
 }
 
 .service-item-clean[open] {
-  border-color: rgba(26, 49, 96, 0.25);
-  box-shadow: 0 10px 30px rgba(26, 49, 96, 0.1);
+  border-color: rgba(25, 27, 53, 0.25);
+  box-shadow: 0 10px 30px rgba(25, 27, 53, 0.1);
 }
 
 .service-summary-clean {
@@ -1080,7 +1080,7 @@ p {
 }
 
 .service-clean-cta:hover {
-  color: #1A3160;
+  color: #191B35;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -1105,7 +1105,7 @@ p {
   border: 1px solid #DCE7F6;
   border-radius: var(--radius-lg);
   padding: 44px 44px 44px;
-  box-shadow: 0 4px 24px rgba(26, 49, 96, 0.05);
+  box-shadow: 0 4px 24px rgba(25, 27, 53, 0.05);
 }
 
 .referrers-header-row {
@@ -1173,8 +1173,8 @@ p {
 }
 
 .referrers-feature-icon {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   display: block;
   transition: transform var(--transition-fast);
 }
@@ -1239,7 +1239,7 @@ p {
 }
 
 .service-dialog::backdrop {
-  background: rgba(26, 49, 96, 0.65);
+  background: rgba(25, 27, 53, 0.65);
   backdrop-filter: blur(5px);
 }
 
@@ -1370,11 +1370,11 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url('assets/textura-institucion.png');
+  background-image: url('assets/mxi-fondoweb.jpg');
   background-size: cover;
-  background-position: center center;
+  background-position: center bottom;
   background-repeat: no-repeat;
-  opacity: 0.22;
+  opacity: 1;
   pointer-events: none;
   z-index: -1;
 }
@@ -1413,7 +1413,7 @@ p {
   position: absolute;
   bottom: -20px;
   right: -20px;
-  background: rgba(26, 49, 96, 0.58);
+  background: rgba(25, 27, 53, 0.58);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   color: var(--white);
@@ -1903,7 +1903,7 @@ p {
 
 .staff-card:hover {
   border-color: #B5C9E5;
-  box-shadow: 0 12px 30px rgba(26, 49, 96, 0.12);
+  box-shadow: 0 12px 30px rgba(25, 27, 53, 0.12);
   transform: translateY(-4px);
 }
 
@@ -1989,7 +1989,7 @@ p {
   border-radius: 50%;
   margin-bottom: 20px;
   overflow: hidden;
-  box-shadow: 0 6px 20px rgba(26, 49, 96, 0.16);
+  box-shadow: 0 6px 20px rgba(25, 27, 53, 0.16);
   border: 3.5px solid var(--white);
   display: flex;
   align-items: center;
@@ -2017,7 +2017,7 @@ p {
    ========================================================================== */
 
 .brand-pattern-banner {
-  background: radial-gradient(circle at 50% 50%, #1A3160 0%, #191B35 60%, #191B35 100%);
+  background: #191B35;
   color: var(--white);
   position: relative;
   overflow: hidden;
@@ -2033,11 +2033,11 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url('assets/textura-institucion.png');
+  background-image: url('assets/mxi-fondoweb.jpg');
   background-size: cover;
-  background-position: center center;
+  background-position: center bottom;
   background-repeat: no-repeat;
-  opacity: 0.10;
+  opacity: 1;
   pointer-events: none;
   z-index: 1;
 }
@@ -2064,7 +2064,7 @@ p {
   transform: translate(-50%, -50%);
   width: 700px;
   height: 380px;
-  background: radial-gradient(ellipse at center, rgba(26, 49, 96, 0.45) 0%, rgba(0, 207, 255, 0.12) 40%, transparent 70%);
+  background: radial-gradient(ellipse at center, rgba(25, 27, 53, 0.45) 0%, rgba(0, 207, 255, 0.12) 40%, transparent 70%);
   filter: blur(40px);
   pointer-events: none;
   z-index: 1;
@@ -2342,8 +2342,8 @@ p {
 }
 
 .gallery-arrow-btn:disabled {
-  opacity: 0;
-  visibility: hidden;
+  opacity: 0.45;
+  cursor: default;
 }
 
 .gallery-shape-card {
@@ -2357,7 +2357,7 @@ p {
 
 .gallery-shape-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 18px 42px rgba(26, 49, 96, 0.14);
+  box-shadow: 0 18px 42px rgba(25, 27, 53, 0.14);
 }
 
 .gallery-shape-img {
@@ -2397,7 +2397,7 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(0, 207, 255, 0.38) 0%, rgba(26, 49, 96, 0.38) 100%);
+  background: linear-gradient(180deg, rgba(0, 207, 255, 0.38) 0%, rgba(25, 27, 53, 0.38) 100%);
   mix-blend-mode: multiply;
   pointer-events: none;
   transition: opacity var(--transition-normal);
@@ -2449,11 +2449,11 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url('assets/textura-institucion.png');
+  background-image: url('assets/mxi-fondoweb.jpg');
   background-size: cover;
-  background-position: center center;
+  background-position: center bottom;
   background-repeat: no-repeat;
-  opacity: 0.22;
+  opacity: 1;
   pointer-events: none;
   z-index: 0;
 }
@@ -2686,11 +2686,11 @@ p {
   gap: 8px;
   padding: 12px 16px;
   border-radius: var(--radius-full);
-  background-color: #1A3160;
+  background-color: var(--blue-btn-icon);
   color: var(--white);
   font-size: 0.92rem;
   font-weight: 600;
-  box-shadow: 0 4px 12px rgba(26, 49, 96, 0.3);
+  box-shadow: 0 4px 12px rgba(25, 27, 53, 0.3);
 }
 
 .btn-mobile-turno:hover {
@@ -2904,8 +2904,8 @@ p {
 
   .slide-overlay {
     background: linear-gradient(180deg, 
-      rgba(26, 49, 96, 0.95) 0%, 
-      rgba(26, 49, 96, 0.92) 100%
+      rgba(25, 27, 53, 0.95) 0%, 
+      rgba(25, 27, 53, 0.92) 100%
     );
   }
 
@@ -3185,12 +3185,12 @@ p {
   align-items: flex-start;
   text-align: left;
   min-height: 300px;
-  padding: 22px 20px 20px;
+  padding: 22px 20px 70px;
   border-radius: 24px;
   overflow: hidden;
   border: 1px solid var(--border-color);
   background-color: var(--white);
-  box-shadow: 0 1px 2px rgba(25, 27, 53, 0.04), 0 10px 30px -12px rgba(26, 49, 96, 0.12);
+  box-shadow: 0 1px 2px rgba(25, 27, 53, 0.04), 0 10px 30px -12px rgba(25, 27, 53, 0.12);
   transition: transform var(--transition-normal), box-shadow var(--transition-normal);
 }
 
@@ -3208,7 +3208,7 @@ p {
 .service-card:hover,
 .service-card:focus-within {
   transform: translateY(-6px);
-  box-shadow: 0 24px 48px -18px rgba(26, 49, 96, 0.45);
+  box-shadow: 0 24px 48px -18px rgba(25, 27, 53, 0.45);
 }
 
 .service-card:hover::before,
@@ -3366,11 +3366,16 @@ p {
 
 .service-card-more {
   position: absolute;
-  top: 20px;
+  bottom: 18px;
   right: 18px;
-  width: 36px;
   height: 36px;
-  border-radius: 50%;
+  min-width: 36px;
+  padding: 0 10px 0 14px;
+  gap: 6px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -3389,7 +3394,22 @@ p {
 .service-card:focus-within .service-card-more {
   background-color: var(--white);
   color: var(--blue-btn-icon);
+}
+
+.service-card-more svg {
+  transition: transform var(--transition-normal);
+}
+
+.service-card:hover .service-card-more svg,
+.service-card:focus-within .service-card-more svg {
   transform: rotate(45deg);
+}
+
+@media (max-width: 680px) {
+  .service-card-more {
+    padding: 0 8px 0 12px;
+    font-size: 0.72rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -3418,7 +3438,7 @@ p {
 
   .service-card {
     min-height: 0;
-    padding: 16px 14px 14px;
+    padding: 16px 14px 54px;
     border-radius: 20px;
   }
 
@@ -3435,9 +3455,9 @@ p {
   }
 
   .service-card-more {
-    top: 14px;
+    bottom: 12px;
     right: 12px;
-    width: 30px;
+    min-width: 30px;
     height: 30px;
   }
 
@@ -3459,4 +3479,70 @@ p {
   .tech-title-line {
     white-space: nowrap;
   }
+}
+
+
+/* Fondo institucional mxi_fondoweb: sin puntos ni resplandores encima */
+.tech-banner-matrix,
+.tech-banner-glow,
+.closing-bg-glow {
+  display: none;
+}
+
+/* Galería a ancho completo: 4 fotos visibles a la vez en pantallas grandes */
+.gallery-section > .container {
+  max-width: 1640px;
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+@media (min-width: 1101px) {
+  .gallery-track .gallery-shape-card {
+    flex-basis: calc((100% - 3 * 28px) / 4);
+  }
+}
+
+@media (min-width: 993px) and (max-width: 1100px) {
+  .gallery-track .gallery-shape-card {
+    flex-basis: calc((100% - 2 * 28px) / 3);
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-section > .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/* Ajustes mobile (pedido 09/12): sin barra fija inferior, sin "Solicitar turno" en el header,
+   tarjeta 20+ más salida de la foto y patrón de fondo más chico en "Acerca de nosotros" */
+@media (max-width: 868px) {
+  .mobile-bottom-bar {
+    display: none;
+  }
+
+  body {
+    padding-bottom: 0;
+  }
+
+  .header-actions .btn-turnos {
+    display: none;
+  }
+
+  .institution-stat-card {
+    right: -14px;
+    bottom: -32px;
+  }
+
+  .institution-section::before {
+    background-size: 1300px auto;
+    background-repeat: repeat;
+    background-position: center top;
+  }
+}
+
+/* Foto 9 de Julio (vertical): encuadre alto para que se vea el cartel */
+.location-facade-img[src*="fachada-9-de-julio"] {
+  object-position: center 22%;
 }
